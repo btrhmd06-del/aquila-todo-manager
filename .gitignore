@@ -6,3 +6,7 @@ data/*.db-*
 build/
 dist/
 *.log
+# root db
+*.db
+*.db-*
+*.db.bak*
